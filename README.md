@@ -19,4 +19,4 @@ npm test            # node:test via tsx
 
 Files in `*/broken/` are meant to fail (they show the compiler errors from the videos) and have their own npm scripts.
 
-By Qiang Hao, author of *Grokking Relational Database Design* (Manning).
+By [Qiang Hao](https://qhao.info/), author of [*Grokking Relational Database Design*](https://mng.bz/PRER).
