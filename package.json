@@ -1,0 +1,35 @@
+{
+  "name": "typescript-design-patterns",
+  "private": true,
+  "type": "module",
+  "description": "Code for the StructuredCS videos on software design in TypeScript",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx --test \"*/test/*.test.ts\"",
+    "strategy:bug": "tsx strategy-pattern/src/1-switch.ts",
+    "strategy:never": "tsc --ignoreConfig --noEmit --strict strategy-pattern/broken/2-exhaustive-missing-drone.ts",
+    "strategy:record": "tsc --ignoreConfig --noEmit --strict strategy-pattern/broken/4-record-missing-drone.ts",
+    "strategy:sort": "tsx strategy-pattern/src/sort-is-a-strategy.ts",
+    "strategy:unbound": "tsx strategy-pattern/src/6-unbound-bug.ts",
+    "strategy:fixed": "tsx strategy-pattern/src/6-class-behind-function.ts",
+    "repo:bug": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/1-sql-in-route.ts",
+    "repo:fix": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/2-query-function.ts",
+    "repo:generic": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/3-generic-repository.ts",
+    "repo:route": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/5-checkout-route.ts",
+    "repo:missing": "tsc --ignoreConfig --noEmit --pretty false --strict --target es2023 --module nodenext --allowImportingTsExtensions --types node --skipLibCheck repository-pattern/broken/6-missing-method.ts",
+    "repo:twist": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/6-memory-loans.ts",
+    "repo:contract-bug": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx --test --test-reporter=spec repository-pattern/broken/contract-bug.test.ts",
+    "repo:memory": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/7-memory-loans-fixed.ts",
+    "repo:crud": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/8-crud.ts",
+    "repo:report": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/9-report.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
