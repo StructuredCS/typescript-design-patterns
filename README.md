@@ -5,7 +5,7 @@ Each folder goes with one video and stands on its own: watch the video, then run
 
 | Video | The point in one line | Code |
 |---|---|---|
-| ▶ [Strategy Pattern in TypeScript (When a Function Is Enough)](https://youtu.be/eWKE1wTtan4) | In TypeScript, a strategy is usually just a function. | [`strategy-pattern/`](strategy-pattern) |
+| ▶ [Strategy Pattern in TypeScript (When a Function Is Enough)](https://youtu.be/ATvOFrPMGEo) | In TypeScript, a strategy is usually just a function. | [`strategy-pattern/`](strategy-pattern) |
 
 New videos are added here as they come out.
 
