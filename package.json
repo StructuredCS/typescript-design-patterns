@@ -3,9 +3,11 @@
   "private": true,
   "type": "module",
   "description": "Code for the StructuredCS videos on software design in TypeScript",
+  "license": "MIT",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx --test \"*/test/*.test.ts\"",
+    "check:examples": "node scripts/check-examples.mjs",
     "strategy:bug": "tsx strategy-pattern/src/1-switch.ts",
     "strategy:never": "tsc --ignoreConfig --noEmit --strict strategy-pattern/broken/2-exhaustive-missing-drone.ts",
     "strategy:record": "tsc --ignoreConfig --noEmit --strict strategy-pattern/broken/4-record-missing-drone.ts",

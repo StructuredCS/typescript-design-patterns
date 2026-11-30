@@ -1,5 +1,7 @@
 # Design Patterns in TypeScript
 
+[![CI](https://github.com/StructuredCS/typescript-design-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/StructuredCS/typescript-design-patterns/actions/workflows/ci.yml)
+
 Code for the [StructuredCS](https://www.youtube.com/@StructuredCS) videos on software design in TypeScript.
 Each folder goes with one video and stands on its own: watch the video, then run the code.
 
@@ -15,8 +17,11 @@ New videos are added here as they come out.
 npm install
 npm run typecheck   # everything in */src and */test compiles
 npm test            # node:test via tsx
+npm run check:examples  # every demo from the videos still behaves as shown
 ```
 
-Files in `*/broken/` are meant to fail (they show the compiler errors from the videos) and have their own npm scripts.
+Files in `*/broken/` are meant to fail (they show the compiler errors from the videos) and have their own npm scripts. CI runs all of the above on every push.
 
 By [Qiang Hao](https://qhao.info/), author of [*Grokking Relational Database Design*](https://mng.bz/PRER).
+
+Licensed under the [MIT License](LICENSE).

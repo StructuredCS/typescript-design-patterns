@@ -1,0 +1,32 @@
+// Runs every demo from the videos and checks it still behaves the way the video shows:
+// working examples run cleanly, and broken ones fail with the error shown on screen.
+// When a new video adds npm scripts, add a row for each one here.
+import { spawnSync } from "node:child_process";
+
+const examples = [
+  // [npm script, "runs" or text the failure output must contain]
+  ["strategy:bug", "runs"],
+  ["strategy:sort", "runs"],
+  ["strategy:fixed", "runs"],
+  ["strategy:never", "error TS2322"],
+  ["strategy:record", "error TS2741"],
+  ["strategy:unbound", "TypeError"],
+];
+
+let failures = 0;
+for (const [script, expected] of examples) {
+  const run = spawnSync("npm", ["run", "--silent", script], {
+    encoding: "utf8",
+    shell: process.platform === "win32",
+  });
+  const output = `${run.stdout ?? ""}${run.stderr ?? ""}`;
+  const ok = expected === "runs"
+    ? run.status === 0
+    : run.status !== 0 && output.includes(expected);
+  console.log(`${ok ? "ok  " : "FAIL"} ${script}: ${expected === "runs" ? "runs" : `fails with ${expected}`}`);
+  if (!ok) {
+    failures++;
+    console.log(output.trim().replace(/^/gm, "     "));
+  }
+}
+process.exit(failures ? 1 : 0);
