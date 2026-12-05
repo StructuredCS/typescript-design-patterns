@@ -11,6 +11,16 @@ const examples = [
   ["strategy:never", "error TS2322"],
   ["strategy:record", "error TS2741"],
   ["strategy:unbound", "TypeError"],
+  ["repo:bug", "runs"],
+  ["repo:fix", "runs"],
+  ["repo:generic", "runs"],
+  ["repo:route", "runs"],
+  ["repo:twist", "runs"],
+  ["repo:memory", "runs"],
+  ["repo:crud", "runs"],
+  ["repo:report", "runs"],
+  ["repo:missing", "error TS2741"],
+  ["repo:contract-bug", "3 !== 2"],
 ];
 
 let failures = 0;

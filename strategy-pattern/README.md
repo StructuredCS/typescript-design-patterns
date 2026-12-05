@@ -34,4 +34,4 @@ The slides show the same code without `export` keywords.
 
 ## Next
 
-**Repository Pattern in TypeScript, With and Without It** (coming next): the same swapping idea one layer down, for where your data lives.
+**[Repository Pattern in TypeScript, With and Without It](https://youtu.be/TTfCYTVJ734)** ([code](../repository-pattern)): the same swapping idea one layer down, for where your data lives.

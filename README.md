@@ -8,10 +8,13 @@ Each folder goes with one video and stands on its own: watch the video, then run
 | Video | The point in one line | Code |
 |---|---|---|
 | ▶ [Strategy Pattern in TypeScript (When a Function Is Enough)](https://youtu.be/ATvOFrPMGEo) | In TypeScript, a strategy is usually just a function. | [`strategy-pattern/`](strategy-pattern) |
+| ▶ [Repository Pattern in TypeScript, With and Without It](https://youtu.be/TTfCYTVJ734) | Put a repository where your code depends on rules about the data, not around every table. | [`repository-pattern/`](repository-pattern) |
 
 New videos are added here as they come out.
 
 ## Run the code
+
+Needs Node 22 or later.
 
 ```bash
 npm install
