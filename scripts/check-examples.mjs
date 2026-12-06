@@ -21,6 +21,12 @@ const examples = [
   ["repo:report", "runs"],
   ["repo:missing", "error TS2741"],
   ["repo:contract-bug", "3 !== 2"],
+  ["n1:loop", "runs"],
+  ["n1:time", "runs"],
+  ["n1:join", "runs"],
+  ["n1:batch", "runs"],
+  ["n1:export", "runs"],
+  ["n1:parallel", "runs"],
 ];
 
 let failures = 0;

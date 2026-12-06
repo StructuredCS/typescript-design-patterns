@@ -23,11 +23,20 @@
     "repo:contract-bug": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx --test --test-reporter=spec repository-pattern/broken/contract-bug.test.ts",
     "repo:memory": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/7-memory-loans-fixed.ts",
     "repo:crud": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/8-crud.ts",
-    "repo:report": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/9-report.ts"
+    "repo:report": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx repository-pattern/src/9-report.ts",
+    "n1:loop": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/1-loop.ts",
+    "n1:time": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/2-timing.ts",
+    "n1:join": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/3-join.ts",
+    "n1:batch": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/4-batch.ts",
+    "n1:export": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/5-export.ts",
+    "n1:parallel": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/6-parallel.ts"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "embedded-postgres": "19.0.0-beta.20",
+    "pg": "^8.23.1",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },

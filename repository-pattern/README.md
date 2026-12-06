@@ -39,7 +39,7 @@ Shared setup: `src/db.ts` (schema and seed data) and `src/http.ts` (a tiny helpe
 
 ## Notes
 
-- Needs Node 22 or later, for the built-in `node:sqlite` module.
+- Needs Node 22.13 or later, for the built-in `node:sqlite` module (unflagged from 22.13).
 - The examples keep the code short for the video. A real route would validate `req.body`, and a real database would generate the in-memory IDs.
 
 ## Next
