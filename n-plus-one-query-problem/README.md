@@ -1,8 +1,8 @@
 # N+1 Query Problem in TypeScript (Count the Round Trips)
 
-[![Watch: N+1 Query Problem in TypeScript (Count the Round Trips)](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
+[![Watch: N+1 Query Problem in TypeScript (Count the Round Trips)](https://img.youtube.com/vi/dQlHtahz5aM/maxresdefault.jpg)](https://youtu.be/dQlHtahz5aM)
 
-▶ **[Watch the video on YouTube](https://youtu.be/VIDEO_ID)** (12 minutes)
+▶ **[Watch the video on YouTube](https://youtu.be/dQlHtahz5aM)** (12 minutes)
 
 A loop that sends one query per row is only slow when every query is a round trip to a database server and the number of rows grows with your data.
 Count round trips, not queries: on SQLite inside your process the same 1,001 queries are nearly free, but on a Postgres server one millisecond away they take over a second, and one JOIN gets the same list in five milliseconds.
@@ -21,13 +21,13 @@ Running example: a library app (Express 5 + a real Postgres 19 server that the `
 
 | Step | In the video | File | Run |
 |---|---|---|---|
-| 1. The loop: one query for the overdue loans, then one per loan (1,001 queries) | [0:00](https://youtu.be/VIDEO_ID?t=0) | `src/1-loop.ts`, `src/repositories.ts` | `npm run n1:loop` |
-| 2. The tables, the repositories and the query counter | [3:42](https://youtu.be/VIDEO_ID?t=222) | `src/schema.sql`, `src/count.ts` | — |
-| 3. Timed on SQLite in process, Postgres on the same machine, and Postgres 1 ms away | [6:18](https://youtu.be/VIDEO_ID?t=378) | `src/2-timing.ts`, `src/network.ts` | `npm run n1:time` |
-| 4. Fix 1: one JOIN behind `overdueWithMembers` | [7:34](https://youtu.be/VIDEO_ID?t=454) | `src/3-join.ts` | `npm run n1:join` |
-| 5. Fix 2: a batch with `findByIds`, when you can't join | [8:45](https://youtu.be/VIDEO_ID?t=525) | `src/4-batch.ts` | `npm run n1:batch` |
-| 6. Pin the query count in a test | [9:14](https://youtu.be/VIDEO_ID?t=554) | `test/overdue.test.ts` | `npm test` |
-| 7. Example B: an export with one count per member (401 queries), fixed with one `GROUP BY` | [10:48](https://youtu.be/VIDEO_ID?t=648) | `src/5-export.ts` | `npm run n1:export` |
+| 1. The loop: one query for the overdue loans, then one per loan (1,001 queries) | [0:00](https://youtu.be/dQlHtahz5aM?t=0) | `src/1-loop.ts`, `src/repositories.ts` | `npm run n1:loop` |
+| 2. The tables, the repositories and the query counter | [3:29](https://youtu.be/dQlHtahz5aM?t=209) | `src/schema.sql`, `src/count.ts` | — |
+| 3. Timed on SQLite in process, Postgres on the same machine, and Postgres 1 ms away | [5:59](https://youtu.be/dQlHtahz5aM?t=359) | `src/2-timing.ts`, `src/network.ts` | `npm run n1:time` |
+| 4. Fix 1: one JOIN behind `overdueWithMembers` | [7:13](https://youtu.be/dQlHtahz5aM?t=433) | `src/3-join.ts` | `npm run n1:join` |
+| 5. Fix 2: a batch with `findByIds`, when you can't join | [8:17](https://youtu.be/dQlHtahz5aM?t=497) | `src/4-batch.ts` | `npm run n1:batch` |
+| 6. Pin the query count in a test | [8:45](https://youtu.be/dQlHtahz5aM?t=525) | `test/overdue.test.ts` | `npm test` |
+| 7. Example B: an export with one count per member (401 queries), fixed with one `GROUP BY` | [10:04](https://youtu.be/dQlHtahz5aM?t=604) | `src/5-export.ts` | `npm run n1:export` |
 
 Shared setup: `src/db.ts` (row types and seed rows), `src/postgres.ts` (starts Postgres and loads the rows), `src/sqlite.ts` (the same repositories for SQLite), `src/measure.ts` (times a route on the three setups) and `src/http.ts` (sends one request to the app).
 
