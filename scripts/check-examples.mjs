@@ -27,6 +27,20 @@ const examples = [
   ["n1:batch", "runs"],
   ["n1:export", "runs"],
   ["n1:parallel", "runs"],
+  ["oidc:bug", "runs"],
+  ["oidc:flow", "runs"],
+  ["oidc:tokens", "runs"],
+  ["oidc:fix", "runs"],
+  ["oidc:api", "runs"],
+  ["stride:attacks", "runs"],
+  ["stride:fixed", "runs"],
+  ["pages:offset", "runs"],
+  ["pages:deep", "runs"],
+  ["pages:timestamp", "runs"],
+  ["pages:cursor", "runs"],
+  ["pages:deep-cursor", "runs"],
+  ["pages:inclusive", "runs"],
+  // pages:sync is left out on purpose: it walks a million rows twice (about 10 minutes).
 ];
 
 let failures = 0;

@@ -1,6 +1,6 @@
 # Repository Pattern in TypeScript, With and Without It
 
-[![Watch: Repository Pattern in TypeScript, With and Without It](https://img.youtube.com/vi/TTfCYTVJ734/maxresdefault.jpg)](https://youtu.be/TTfCYTVJ734)
+[![Watch: Repository Pattern in TypeScript, With and Without It](thumbnail.png)](https://youtu.be/TTfCYTVJ734)
 
 ▶ **[Watch the video on YouTube](https://youtu.be/TTfCYTVJ734)** (12 minutes)
 

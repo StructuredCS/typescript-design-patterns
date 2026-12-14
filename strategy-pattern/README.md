@@ -1,6 +1,6 @@
 # Strategy Pattern in TypeScript (When a Function Is Enough)
 
-[![Watch: Strategy Pattern in TypeScript (When a Function Is Enough)](https://img.youtube.com/vi/ATvOFrPMGEo/maxresdefault.jpg)](https://youtu.be/ATvOFrPMGEo)
+[![Watch: Strategy Pattern in TypeScript (When a Function Is Enough)](thumbnail.png)](https://youtu.be/ATvOFrPMGEo)
 
 ▶ **[Watch the video on YouTube](https://youtu.be/ATvOFrPMGEo)** (12 minutes)
 

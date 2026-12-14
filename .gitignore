@@ -1,2 +1,5 @@
 node_modules/
 _video/
+oauth-vs-openid-connect/
+offset-vs-cursor-pagination/
+stride-threat-modeling-example/

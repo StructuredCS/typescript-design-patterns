@@ -29,7 +29,21 @@
     "n1:join": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/3-join.ts",
     "n1:batch": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/4-batch.ts",
     "n1:export": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/5-export.ts",
-    "n1:parallel": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/6-parallel.ts"
+    "n1:parallel": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx n-plus-one-query-problem/src/6-parallel.ts",
+    "oidc:bug": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx oauth-vs-openid-connect/src/1-login-with-access-token.ts",
+    "oidc:flow": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx oauth-vs-openid-connect/src/2-login-flow.ts",
+    "oidc:tokens": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx oauth-vs-openid-connect/src/3-two-tokens.ts",
+    "oidc:fix": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx oauth-vs-openid-connect/src/4-login-with-id-token.ts",
+    "oidc:api": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx oauth-vs-openid-connect/src/5-calendar-api.ts",
+    "stride:attacks": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx stride-threat-modeling-example/src/2-attacks.ts",
+    "stride:fixed": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx stride-threat-modeling-example/src/4-attacks-on-fixed.ts",
+    "pages:offset": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/1-offset.ts",
+    "pages:deep": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/2-deep-pages.ts",
+    "pages:timestamp": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/3-timestamp-cursor.ts",
+    "pages:cursor": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/4-cursor.ts",
+    "pages:deep-cursor": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/5-deep-pages-cursor.ts",
+    "pages:sync": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/6-sync.ts",
+    "pages:inclusive": "NODE_OPTIONS=--disable-warning=ExperimentalWarning tsx offset-vs-cursor-pagination/src/extra-inclusive-cursor.ts"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
@@ -41,6 +55,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "jose": "^6.3.1"
   }
 }

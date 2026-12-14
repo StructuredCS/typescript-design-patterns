@@ -1,6 +1,6 @@
 # N+1 Query Problem in TypeScript (Count the Round Trips)
 
-[![Watch: N+1 Query Problem in TypeScript (Count the Round Trips)](https://img.youtube.com/vi/dQlHtahz5aM/maxresdefault.jpg)](https://youtu.be/dQlHtahz5aM)
+[![Watch: N+1 Query Problem in TypeScript (Count the Round Trips)](thumbnail.png)](https://youtu.be/dQlHtahz5aM)
 
 ▶ **[Watch the video on YouTube](https://youtu.be/dQlHtahz5aM)** (12 minutes)
 
