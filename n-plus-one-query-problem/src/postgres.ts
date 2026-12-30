@@ -32,7 +32,19 @@ export async function startPostgres() {
   await db.query(
     "INSERT INTO loans (id, book_id, member_id, due_on) SELECT * FROM unnest($1::int[], $2::int[], $3::int[], $4::date[])",
     [LOANS.map((l) => l.id), LOANS.map((l) => l.bookId), LOANS.map((l) => l.memberId), LOANS.map((l) => l.dueOn)]);
-  return { db, port, stop: async () => { await db.end(); await server.stop(); } };
+  return { db, port, stop: async () => { await closePool(db); await server.stop(); } };
+}
+
+// pool.end() resolves before its connections have finished closing. Stopping Postgres in
+// that gap makes them fail with "terminating connection", so wait until each one is gone.
+export async function closePool(pool: Pool) {
+  let open = pool.totalCount;
+  const closed = new Promise<void>((resolve) => {
+    if (open === 0) resolve();
+    pool.on("remove", () => { if (--open === 0) resolve(); });
+  });
+  await pool.end();
+  await closed;
 }
 
 async function freePort() {

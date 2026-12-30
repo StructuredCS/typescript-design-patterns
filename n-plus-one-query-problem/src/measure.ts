@@ -6,7 +6,7 @@ import type { DatabaseSync } from "node:sqlite";
 import { countQueries } from "./count.ts";
 import { get } from "./http.ts";
 import { slowLink } from "./network.ts";
-import { connect, startPostgres, type Pool } from "./postgres.ts";
+import { closePool, connect, startPostgres, type Pool } from "./postgres.ts";
 import { countSqlite, openSqlite } from "./sqlite.ts";
 
 export type Versions = {
@@ -29,7 +29,7 @@ export async function measure(app: Versions, path = "/loans/overdue") {
   await get(app.postgres(remote), path);
   await time("Postgres, 1 ms away", countQueries(remote), app.postgres(remote), path);
 
-  await remote.end();
+  await closePool(remote);
   link.close();
   await stop();
 }

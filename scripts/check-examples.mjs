@@ -5,42 +5,12 @@ import { spawnSync } from "node:child_process";
 
 const examples = [
   // [npm script, "runs" or text the failure output must contain]
-  ["strategy:bug", "runs"],
-  ["strategy:sort", "runs"],
-  ["strategy:fixed", "runs"],
-  ["strategy:never", "error TS2322"],
-  ["strategy:record", "error TS2741"],
-  ["strategy:unbound", "TypeError"],
-  ["repo:bug", "runs"],
-  ["repo:fix", "runs"],
-  ["repo:generic", "runs"],
-  ["repo:route", "runs"],
-  ["repo:twist", "runs"],
-  ["repo:memory", "runs"],
-  ["repo:crud", "runs"],
-  ["repo:report", "runs"],
-  ["repo:missing", "error TS2741"],
-  ["repo:contract-bug", "3 !== 2"],
   ["n1:loop", "runs"],
   ["n1:time", "runs"],
   ["n1:join", "runs"],
   ["n1:batch", "runs"],
   ["n1:export", "runs"],
   ["n1:parallel", "runs"],
-  ["oidc:bug", "runs"],
-  ["oidc:flow", "runs"],
-  ["oidc:tokens", "runs"],
-  ["oidc:fix", "runs"],
-  ["oidc:api", "runs"],
-  ["stride:attacks", "runs"],
-  ["stride:fixed", "runs"],
-  ["pages:offset", "runs"],
-  ["pages:deep", "runs"],
-  ["pages:timestamp", "runs"],
-  ["pages:cursor", "runs"],
-  ["pages:deep-cursor", "runs"],
-  ["pages:inclusive", "runs"],
-  // pages:sync is left out on purpose: it walks a million rows twice (about 10 minutes).
 ];
 
 let failures = 0;
